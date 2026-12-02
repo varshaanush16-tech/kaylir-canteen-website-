@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kaylir Canteen | Catering &amp; Visit</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <h1>Kaylir Canteen</h1>
+      <p class="tagline">Catering Inquiries &amp; Location</p>
+    </header>
+
+    <nav class="navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="catering.html">Catering &amp; Visit</a>
+    </nav>
+
+    <main class="page-shell">
+      <section class="section-card">
+        <h2>Catering Inquiries &amp; Location</h2>
+        <p>
+          Planning a small family gathering or corporate lunch order? Send a
+          request below or call us directly.
+        </p>
+        <p>
+          <strong>Phone:</strong>
+          <a href="tel:+919876543210">+91 98765 43210</a>
+          &nbsp;|&nbsp;
+          <strong>Address:</strong> 9, 1st Main Rd, CIT Colony, Mylapore,
+          Chennai, Tamil Nadu 600004
+        </p>
+        <p>
+          <a
+            href="https://maps.app.goo.gl/BnwzbfTy5AyXbS3j7"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Google Maps Location</a
+          >
+        </p>
+
+        <form id="inquiry-form" class="inquiry-form">
+          <label for="customer-name">Your Name</label>
+          <input
+            type="text"
+            id="customer-name"
+            name="customer-name"
+            placeholder="Enter your name"
+          />
+
+          <label for="customer-phone">Phone Number</label>
+          <input
+            type="tel"
+            id="customer-phone"
+            name="customer-phone"
+            placeholder="Enter 10-digit phone number"
+          />
+
+          <label for="order-details">Order Type &amp; Approx. Count</label>
+          <textarea
+            id="order-details"
+            name="order-details"
+            rows="3"
+            placeholder="Example: 25 office lunch boxes for Friday at 1:00 PM"
+          ></textarea>
+
+          <button type="submit" class="submit-btn">Send Inquiry</button>
+        </form>
+
+        <p id="form-status" class="form-status"></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Kaylir Canteen &bull; Open Daily 7:00 AM – 10:30 PM</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

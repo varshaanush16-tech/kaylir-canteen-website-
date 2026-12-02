@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kaylir Canteen | Menu</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <h1>Kaylir Canteen</h1>
+      <p class="tagline">Daily Menu &amp; Meal Timings</p>
+    </header>
+
+    <nav class="navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="catering.html">Catering &amp; Visit</a>
+    </nav>
+
+    <main class="page-shell">
+      <section class="section-card">
+        <h2>Menu &amp; Timings</h2>
+
+        <div class="filter-controls">
+          <button type="button" class="filter-btn active" data-category="all">
+            All Items
+          </button>
+          <button type="button" class="filter-btn" data-category="tiffin">
+            Morning Tiffin (7 AM – 11 AM)
+          </button>
+          <button type="button" class="filter-btn" data-category="meals">
+            Lunch Meals (12 PM – 3:30 PM)
+          </button>
+          <button type="button" class="filter-btn" data-category="snacks">
+            Evening Snacks &amp; Coffee (4 PM – 10:30 PM)
+          </button>
+        </div>
+
+        <ul class="menu-list">
+          <li class="menu-item" data-category="tiffin">
+            <strong>Idli &amp; Medu Vada Set</strong>
+            <span>₹60</span>
+          </li>
+          <li class="menu-item" data-category="tiffin">
+            <strong>Ghee Roast Masala Dosa</strong>
+            <span>₹95</span>
+          </li>
+          <li class="menu-item" data-category="tiffin">
+            <strong>Ven Pongal &amp; Chutney</strong>
+            <span>₹75</span>
+          </li>
+          <li class="menu-item" data-category="meals">
+            <strong>Traditional South Indian Meals</strong>
+            <span>₹140</span>
+          </li>
+          <li class="menu-item" data-category="meals">
+            <strong>Office Lunch Combo Box</strong>
+            <span>₹160</span>
+          </li>
+          <li class="menu-item" data-category="snacks">
+            <strong>Hot Filter Coffee</strong>
+            <span>₹30</span>
+          </li>
+          <li class="menu-item" data-category="snacks">
+            <strong>Onion Bajji &amp; Sundal</strong>
+            <span>₹55</span>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Kaylir Canteen &bull; Open Daily 7:00 AM – 10:30 PM</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
